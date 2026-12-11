@@ -10,6 +10,7 @@ Presentació:
 M'agraden el videojocs i la programació🎮🕹️
 
 ## PROGRAMES:
+1.https://brunocubo.pyscriptapps.com/mastermind/latest/
 
 
 
