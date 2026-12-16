@@ -1,0 +1,10 @@
+nom =input("Nom: ")
+entrades = input("Quantes entrades vols comprar? ")
+num_entrades = int(entrades)
+preu_per_entrada = 10
+total = num_entrades * preu_per_entrada
+print("El total a pagar és:", total)
+if num_entrades > 4:
+    descompte=total-5
+    print("Descompte aplicat.")
+    print("Hola", nom, "el total a pagar amb descompte és:", descompte)
