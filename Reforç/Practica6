@@ -1,0 +1,14 @@
+secreta = ["R", "V","B", "G"]
+jugades = [
+    ["R", "B", "V", "G"],
+    ["N", "V", "B", "G"],
+    ["R", "V", "B", "G"],
+]
+jugades[1][0] = "G"
+print("jugada 1 modificada:", jugades[1])
+for fila in range(3):
+    plens = 0
+    for columna in range(4):
+        if jugades[fila][columna] == secreta[columna]:
+            plens += 1
+    print("Jugada", fila, ":", plens, "plens")
