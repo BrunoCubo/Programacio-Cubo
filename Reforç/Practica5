@@ -1,0 +1,12 @@
+edat = int(input("Edat: "))
+Alçada = int(input("Alçada en cm: "))
+problemes_cardiacs = input("Tens problemes cardíacs? (si/no): ")
+if edat < 12:
+    print("No compleixes els requisits.")
+else:
+    if Alçada < 140:
+        print("No compleixes els requisits.")
+    elif problemes_cardiacs == "si":
+        print("No compleixes els requisits.")
+    else:
+        print("Pots pujar.")
