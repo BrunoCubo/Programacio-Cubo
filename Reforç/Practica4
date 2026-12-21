@@ -1,0 +1,18 @@
+secret = 7
+intents = 0
+
+while intents < 4:
+    numero = int(input("Endevina el número del (1-10): "))
+    intents += 1
+
+    if numero == secret:
+        print("Enhorabona! l'has encertat!")
+        break
+
+    if numero < secret:
+        print("és més gran!")
+    else:
+        print("és més petit!")
+else:
+    print("Has esgotat els intents. El número era:", secret)
+
